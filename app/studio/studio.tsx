@@ -21,7 +21,7 @@ const names = [
   "Intelligent Network Fraud Detection System",
 ] as const;
 const empty: StudioContentState = {
-  profile: { githubUsername: "ruwactrl" },
+  profile: { githubUsername: "vyaashikavinod-source" },
   experience: [],
   education: [],
   projectLinks: {},
