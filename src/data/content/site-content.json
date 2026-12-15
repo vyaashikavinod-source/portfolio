@@ -1,6 +1,6 @@
 {
   "profile": {
-    "githubUsername": "ruwactrl"
+    "githubUsername": "vyaashikavinod-source"
   },
   "experience": [],
   "education": [],
@@ -17,6 +17,9 @@
       "githubUrl": "https://github.com/vyaashikavinod-source/Medscout",
       "liveDemoUrl": "https://medscout-demo.onrender.com"
     },
-    "Intelligent Network Fraud Detection System": {}
+    "Intelligent Network Fraud Detection System": {},
+    "Brain Tumor MRI Classification": {
+      "githubUrl": "https://github.com/vyaashikavinod-source/Brain-Tumor-MRI-Classification"
+    }
   }
 }
